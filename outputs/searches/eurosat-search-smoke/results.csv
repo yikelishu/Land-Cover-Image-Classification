@@ -1,2 +1,0 @@
-run_name,activation,hidden_dims,lr,weight_decay,dropout,best_epoch,best_val_accuracy,test_accuracy,experiment_dir,checkpoint_path
-eurosat-search-smoke-run01,relu,"[128, 64]",0.01,0.0001,0.1,1,0.20512820512820512,,/home/gmemory/DL/outputs/experiments/eurosat-search-smoke-run01,/home/gmemory/DL/outputs/experiments/eurosat-search-smoke-run01/checkpoints/best_model.npz
