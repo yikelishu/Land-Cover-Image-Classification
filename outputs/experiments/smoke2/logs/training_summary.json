@@ -1,0 +1,36 @@
+{
+  "run_name": "smoke2",
+  "best_epoch": 2,
+  "best_val_accuracy": 0.27710843373493976,
+  "duration_seconds": 1.1499660015106201,
+  "data_summary": {
+    "class_names": [
+      "AnnualCrop",
+      "Forest",
+      "HerbaceousVegetation",
+      "Highway",
+      "Industrial",
+      "Pasture",
+      "PermanentCrop",
+      "Residential",
+      "River",
+      "SeaLake"
+    ],
+    "split_sizes": {
+      "train": 378,
+      "val": 83,
+      "test": 83
+    },
+    "channel_mean": [
+      0.34386542439460754,
+      0.3797868490219116,
+      0.4068925380706787
+    ],
+    "channel_std": [
+      0.19972024857997894,
+      0.13453252613544464,
+      0.11399257183074951
+    ],
+    "input_dim": 12288
+  }
+}

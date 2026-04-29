@@ -1,0 +1,36 @@
+{
+  "run_name": "eurosat-search-v1-run03",
+  "best_epoch": 14,
+  "best_val_accuracy": 0.5619753086419753,
+  "duration_seconds": 212.5269067287445,
+  "data_summary": {
+    "class_names": [
+      "AnnualCrop",
+      "Forest",
+      "HerbaceousVegetation",
+      "Highway",
+      "Industrial",
+      "Pasture",
+      "PermanentCrop",
+      "Residential",
+      "River",
+      "SeaLake"
+    ],
+    "split_sizes": {
+      "train": 18900,
+      "val": 4050,
+      "test": 4050
+    },
+    "channel_mean": [
+      0.3442661464214325,
+      0.3802386522293091,
+      0.4078482985496521
+    ],
+    "channel_std": [
+      0.20247408747673035,
+      0.13659515976905823,
+      0.11532875895500183
+    ],
+    "input_dim": 12288
+  }
+}

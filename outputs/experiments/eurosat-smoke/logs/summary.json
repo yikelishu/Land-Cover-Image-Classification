@@ -1,0 +1,273 @@
+{
+  "run_name": "eurosat-smoke",
+  "best_epoch": 2,
+  "best_val_accuracy": 0.3373493975903614,
+  "duration_seconds": 0.7881710529327393,
+  "data_summary": {
+    "class_names": [
+      "AnnualCrop",
+      "Forest",
+      "HerbaceousVegetation",
+      "Highway",
+      "Industrial",
+      "Pasture",
+      "PermanentCrop",
+      "Residential",
+      "River",
+      "SeaLake"
+    ],
+    "split_sizes": {
+      "train": 378,
+      "val": 83,
+      "test": 83
+    },
+    "channel_mean": [
+      0.34386542439460754,
+      0.3797868490219116,
+      0.4068925380706787
+    ],
+    "channel_std": [
+      0.19972024857997894,
+      0.13453252613544464,
+      0.11399257183074951
+    ],
+    "input_dim": 12288
+  },
+  "test_metrics": {
+    "loss": 2.0355894837230086,
+    "accuracy": 0.24096385542168675,
+    "balanced_accuracy": 0.23194444444444445,
+    "per_class_accuracy": {
+      "AnnualCrop": 0.1111111111111111,
+      "Forest": 1.0,
+      "HerbaceousVegetation": 0.1111111111111111,
+      "Highway": 0.125,
+      "Industrial": 0.625,
+      "Pasture": 0.0,
+      "PermanentCrop": 0.125,
+      "Residential": 0.2222222222222222,
+      "River": 0.0,
+      "SeaLake": 0.0
+    },
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        1,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        1,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        1,
+        0
+      ]
+    ],
+    "misclassified_examples": [
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/PermanentCrop/PermanentCrop_1649.jpg",
+        "true_label": 6,
+        "pred_label": 0,
+        "confidence": 0.7360711097717285
+      },
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/Highway/Highway_191.jpg",
+        "true_label": 3,
+        "pred_label": 7,
+        "confidence": 0.6447018980979919
+      },
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/Residential/Residential_625.jpg",
+        "true_label": 7,
+        "pred_label": 4,
+        "confidence": 0.6405215263366699
+      },
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/SeaLake/SeaLake_497.jpg",
+        "true_label": 9,
+        "pred_label": 1,
+        "confidence": 0.5947670936584473
+      },
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/Pasture/Pasture_131.jpg",
+        "true_label": 5,
+        "pred_label": 1,
+        "confidence": 0.574622631072998
+      },
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/River/River_1974.jpg",
+        "true_label": 8,
+        "pred_label": 1,
+        "confidence": 0.5677456259727478
+      },
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/SeaLake/SeaLake_1082.jpg",
+        "true_label": 9,
+        "pred_label": 1,
+        "confidence": 0.5354358553886414
+      },
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/SeaLake/SeaLake_2251.jpg",
+        "true_label": 9,
+        "pred_label": 1,
+        "confidence": 0.5282090902328491
+      },
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/SeaLake/SeaLake_380.jpg",
+        "true_label": 9,
+        "pred_label": 1,
+        "confidence": 0.5033020973205566
+      },
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/Highway/Highway_2052.jpg",
+        "true_label": 3,
+        "pred_label": 4,
+        "confidence": 0.501019299030304
+      },
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/SeaLake/SeaLake_800.jpg",
+        "true_label": 9,
+        "pred_label": 8,
+        "confidence": 0.4994142949581146
+      },
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/River/River_1763.jpg",
+        "true_label": 8,
+        "pred_label": 1,
+        "confidence": 0.49075162410736084
+      },
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/Pasture/Pasture_881.jpg",
+        "true_label": 5,
+        "pred_label": 1,
+        "confidence": 0.47979626059532166
+      },
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/River/River_1934.jpg",
+        "true_label": 8,
+        "pred_label": 1,
+        "confidence": 0.4776626229286194
+      },
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/Pasture/Pasture_1551.jpg",
+        "true_label": 5,
+        "pred_label": 1,
+        "confidence": 0.4608319103717804
+      },
+      {
+        "path": "/home/gmemory/DL/EuroSAT_RGB/HerbaceousVegetation/HerbaceousVegetation_709.jpg",
+        "true_label": 2,
+        "pred_label": 1,
+        "confidence": 0.44289469718933105
+      }
+    ]
+  }
+}
